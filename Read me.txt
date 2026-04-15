@@ -1,0 +1,17 @@
+Following are the instruction to run the webapp
+
+1. Open the command Prompt
+2. Go to directory of this folder using cd
+3. Run this command python app.py
+4. After that you will see the link to the server where this app will be display. It will be local host
+5. Open that link of local host in browser to run app
+
+
+Make sure that you have these libraries installed before running above steps:
+
+python
+tensorflow
+keras
+flask
+opencv
+numpy
